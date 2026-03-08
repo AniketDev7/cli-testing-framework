@@ -1,0 +1,31 @@
+{
+  "name": "cli-testing-framework",
+  "version": "1.0.0",
+  "description": "CLI E2E test framework — comprehensive git CLI tests using TypeScript, Jest, and Node child_process",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest --verbose",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "test:report": "jest --verbose && echo '\nReports generated in ./reports/'"
+  },
+  "keywords": [
+    "cli",
+    "e2e",
+    "testing",
+    "automation",
+    "git"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.11",
+    "@types/node": "^20.10.0",
+    "jest": "^29.7.0",
+    "jest-html-reporters": "^3.1.7",
+    "jest-junit": "^16.0.0",
+    "ts-jest": "^29.1.1",
+    "typescript": "^5.3.3"
+  }
+}
